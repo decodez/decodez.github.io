@@ -1,5 +1,12 @@
 # decodez.github.io
 
+**This site has moved** to [akhil-portfolio.fly.dev](https://akhil-portfolio.fly.dev). The address now
+serves a redirect page (`redirect/`), which also maps old `/#/case-studies...` links to `/work` and
+keeps plain paths such as `/resume.pdf`.
+
+The previous React site is still in this repository's history and under the `legacy-site` tag
+(`git checkout legacy-site`). The notes below describe that old site.
+
 Personal portfolio and case-study site for Akhil Prasenan, live at [decodez.github.io](https://decodez.github.io).
 
 ## Stack
