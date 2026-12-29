@@ -1,6 +1,6 @@
 # decodez.github.io
 
-**This site has moved** to [akhil-portfolio.fly.dev](https://akhil-portfolio.fly.dev). The address now
+**This site has moved** to [akhil.kampunglabs.com](https://akhil.kampunglabs.com). The address now
 serves a redirect page (`redirect/`), which also maps old `/#/case-studies...` links to `/work` and
 keeps plain paths such as `/resume.pdf`.
 
